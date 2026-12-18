@@ -27,7 +27,7 @@ AI&nbsp;/&nbsp;ML &nbsp;·&nbsp; Backend &nbsp;·&nbsp; Systems &nbsp;·&nbsp; S
 </picture>
 
 <a href="https://github.com/slazyverse"><img src="https://raw.githubusercontent.com/slazyverse/slazyverse/main/assets/links/github.svg" height="36" alt="GitHub"></a>&nbsp;
-<a href="https://sagar-tailor-portfolio.vercel.app/"><img src="https://raw.githubusercontent.com/slazyverse/slazyverse/main/assets/links/portfolio.svg" height="36" alt="Portfolio"></a>&nbsp;
+<a href="https://dive-into-sagar.vercel.app/"><img src="https://raw.githubusercontent.com/slazyverse/slazyverse/main/assets/links/portfolio.svg" height="36" alt="Portfolio"></a>&nbsp;
 <a href="https://www.linkedin.com/in/sagar-tailor-9a7646377/"><img src="https://raw.githubusercontent.com/slazyverse/slazyverse/main/assets/links/linkedin.svg" height="36" alt="LinkedIn"></a>
 
 <br>
@@ -196,23 +196,20 @@ Surface AQI, formaldehyde (HCHO) hotspots and active-fire monitoring over India,
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/slazyverse/slazyverse/main/assets/projects/portfolio-light.svg">
-  <img src="https://raw.githubusercontent.com/slazyverse/slazyverse/main/assets/projects/portfolio-dark.svg" width="100%" alt="The portfolio's descent: four planes — surface, interface, engine, substrate — pass the camera one after another, each showing one step of a real request">
-</picture>
+<img src="https://raw.githubusercontent.com/slazyverse/sagar-portfolio/main/docs/media/trench.gif" width="100%" alt="The portfolio's trench: a glass DNA ring turns as you scroll, carrying frosted project cards to the front, where the frost melts">
 
-#### [Engineering portfolio](https://sagar-tailor-portfolio.vercel.app/)
+#### [Portfolio: Dive into Sagar](https://dive-into-sagar.vercel.app/)
 
-*The layer underneath.* &nbsp;<sub>Next.js 16 · TypeScript · Three.js / React Three Fiber · Tailwind v4 · Vitest · Playwright — sole author</sub>
+*A portfolio you scroll down into.* &nbsp;<sub>three.js · hand-written GLSL · Vite · Blender Cycles · Playwright · all rights reserved — sole author</sub>
 
-A portfolio built as a cross-section rather than a page. A procedural WebGL city is the way in; beneath it the site descends through interface, engine and substrate, following one real deadlockd request from the click down to the four lines of Go that decide whether it is safe.
+*Sagar* means *ocean*. The site is a 3,800 m dive: every project, skill and year is a place at a different depth (a DNA trench, an engine room, a tunnel, sunken ruins, the abyss), rendered live in the browser and reacting to the pointer.
 
-- **Claims are typed.** A `Claim` cannot be constructed without a `Source` pointing at the file that proves it, so the honesty rule is enforced by the compiler — [`types.ts`](https://github.com/slazyverse/portfolio/blob/main/src/data/types.ts)
-- **Evidence is tested.** A CI suite fetches every cited source and fails the build if a link dies or a quoted excerpt drifts from the file it quotes — [`evidence.test.ts`](https://github.com/slazyverse/portfolio/blob/main/tests/evidence.test.ts)
-- **Budgets are gates.** Initial JavaScript has a hard 200 KB gzipped ceiling checked in CI; the WebGL layer is split out and loaded only after capability probes — [`check-budget.mjs`](https://github.com/slazyverse/portfolio/blob/main/scripts/check-budget.mjs)
-- **Contrast is asserted.** A test parses the design tokens and checks every text–surface pairing against WCAG AA, alongside axe checks in Playwright — [`contrast.test.ts`](https://github.com/slazyverse/portfolio/blob/main/tests/contrast.test.ts)
+- **The GPU sets the resolution.** The renderer measures how long the GPU really needs per frame, not the screen's refresh, and picks a render scale from it, so a weak laptop stays smooth and a strong one stays sharp — [`quality.js`](https://github.com/slazyverse/sagar-portfolio/blob/main/src/core/quality.js)
+- **Light is baked per source, then switched live.** Blender Cycles path-traces each light into its own channel of a lightmap, so the site can turn the tunnel's arches on one at a time — [`tunnel.py`](https://github.com/slazyverse/sagar-portfolio/blob/main/tools/blender/tunnel.py)
+- **The pointer is a fluid.** A small stable-fluids solver turns pointer movement into a velocity field that the dust, plankton and beads all drift through — [`fluid.js`](https://github.com/slazyverse/sagar-portfolio/blob/main/src/core/fluid.js)
+- **Checked like a product.** 52 automated browser checks on the real GPU cover every way to move around, on desktop and phone, with reduced motion and without WebGL — [`flows.mjs`](https://github.com/slazyverse/sagar-portfolio/blob/main/tools/flows.mjs)
 
-**Live** [sagar-tailor-portfolio.vercel.app ↗︎](https://sagar-tailor-portfolio.vercel.app/) &nbsp;·&nbsp; **Repository** [slazyverse/portfolio ↗︎](https://github.com/slazyverse/portfolio)
+**Live** [dive-into-sagar.vercel.app ↗︎](https://dive-into-sagar.vercel.app/) &nbsp;·&nbsp; **Repository** [slazyverse/sagar-portfolio ↗︎](https://github.com/slazyverse/sagar-portfolio)
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/slazyverse/slazyverse/main/assets/dividers/orbit-light.svg">
@@ -248,7 +245,7 @@ A team project whose repository sits with the team lead, [Rexy-5097](https://git
   <img src="https://raw.githubusercontent.com/slazyverse/slazyverse/main/assets/system/core-dark.svg" width="100%" alt="A core of four stacked strata with a request descending through it, while a hover vehicle orbits the outside and passes behind the core">
 </picture>
 
-The interface moves around the system; the system is the thing underneath. GitHub renders images, not runtimes, so this is only a preview — the interactive version, a WebGL descent through one real request and a Banker's algorithm you step through by scrolling, lives on the [portfolio ↗︎](https://sagar-tailor-portfolio.vercel.app/).
+The interface moves around the system; the system is the thing underneath. GitHub renders images, not runtimes, so this is only a preview — the interactive version, a WebGL descent through one real request and a Banker's algorithm you step through by scrolling, lives on my [previous portfolio ↗︎](https://sagar-tailor-portfolio.vercel.app/).
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/slazyverse/slazyverse/main/assets/dividers/stratum-03-substrate-light.svg">
@@ -317,7 +314,7 @@ Directions I'm actively working in — not credentials.
 If you're working on systems, data infrastructure or research software — or you've found something wrong in one of my repositories — I'd like to hear about it.
 
 <p align="center">
-  <a href="https://sagar-tailor-portfolio.vercel.app/"><b>Portfolio ↗︎</b></a> &nbsp;·&nbsp;
+  <a href="https://dive-into-sagar.vercel.app/"><b>Portfolio ↗︎</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/sagar-tailor-9a7646377/"><b>LinkedIn ↗︎</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/slazyverse"><b>GitHub ↗︎</b></a>
 </p>
